@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>Convert a JavaScript object into a JSON string, and send it to the server .</h2>
+    <p id="result"></p>
+    <script>
+        var nah = {
+            name: "Anvay",
+            roll: 12,
+            nationality: "India"
+        }
+        var converted = JSON.stringify(nah)
+        var reverted = JSON.parse(converted)
+        document.getElementById("result").innerHTML = reverted.name
+        function codingal(name, callBack) {
+                console.log("Hello! " + name)
+                callBack()
+
+            }
+
+            function sayGoodbye() {
+                console.log("MEET U SOON");
+            }
+            codingal("bro", sayGoodbye);
+              async function add(g, y) {
+                    let response = await g + y;
+                    display(response);
+                }
+                function display(some) {
+                    document.getElementById("SALESMAN").innerHTML = some;
+                }
+                add(5, 20);
+                  const makeTea = new Promise((resolve, reject) => {
+                        let gamedownloaded = true;
+
+                        if (gamedownloaded) {
+                            resolve("game is ready!");
+                        } else {
+                            reject("Failed!  game did not download. X");
+                        }
+                    });
+                    makeTea
+                        .then((message) => {
+                            console.log(message);
+                        })
+                        .catch((error) => {
+                            console.log(error);
+                        });
+                </script>
+                </body>
+                </html>
